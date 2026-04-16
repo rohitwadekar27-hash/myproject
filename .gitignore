@@ -1,0 +1,3 @@
+*.pdf
+myfolder99/
+!abc.pdf
